@@ -5,6 +5,10 @@
 #include "secrets.h" // Archivo con tus credenciales (¡No lo subas a GitHub!)
 
 // 1. Tus credenciales de red
+// ======================================================================================================
+// Crear un copia del archivo "include\secrets.h.example" y llamarlo "include\secrets.h"
+// y luego llenarlo con los datos reales.
+// ======================================================================================================
 const char* ssid = SECRET_SSID;
 const char* password = SECRET_PASS;
 
